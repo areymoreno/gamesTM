@@ -1,0 +1,12 @@
+node_modules
+.next
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.env
+.DS_Store
+# material de trabajo: pesa demasiado para GitHub y la app no lo usa
+assets/*.mov
+assets/prueba*.png
+assets/image.png

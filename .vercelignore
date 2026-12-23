@@ -1,0 +1,13 @@
+# Sustituye a .gitignore al subir con la CLI: hay que repetir aquí lo privado
+.env
+.env.*
+node_modules
+.next
+.vercel
+*.tsbuildinfo
+.DS_Store
+# material de trabajo: la app solo usa los dos PNG de la firma
+assets/*.mov
+assets/prueba*.png
+assets/image.png
+legacy

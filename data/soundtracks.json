@@ -1,0 +1,3092 @@
+{
+  "ghosts-n-goblins": {
+    "juego": "Ghosts 'n Goblins",
+    "año": 1985,
+    "tema": "Stage Theme 01",
+    "compositor": "Ayako Mori",
+    "url": "https://www.youtube.com/watch?v=RmxARmxAWZA",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-mario-bros": {
+    "juego": "Super Mario Bros.",
+    "año": 1985,
+    "tema": "Ground Theme",
+    "compositor": "Koji Kondo",
+    "url": "https://www.youtube.com/watch?v=NTa6Xbzfq1U",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "castlevania": {
+    "juego": "Castlevania",
+    "año": 1986,
+    "tema": "Vampire Killer",
+    "compositor": "Kinuyo Yamashita, Satoe Terashima",
+    "url": "https://www.youtube.com/watch?v=hR9ShmisZGk",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda": {
+    "juego": "The Legend of Zelda",
+    "año": 1986,
+    "tema": "Title Theme",
+    "compositor": "Koji Kondo",
+    "url": "https://www.youtube.com/watch?v=yjmeb7HCeyU",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "contra": {
+    "juego": "Contra",
+    "año": 1987,
+    "tema": "Title Screen",
+    "compositor": "Hidenori Maezawa, Kiyohiro Sada",
+    "url": "https://www.youtube.com/watch?v=0y2Tvi2RnmI",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy": {
+    "juego": "Final Fantasy",
+    "año": 1987,
+    "tema": "Prelude",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=cijssP1dnQg",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mega-man": {
+    "juego": "Mega Man",
+    "año": 1987,
+    "tema": "Cut Man Stage",
+    "compositor": "Manami Matsumae",
+    "url": "https://www.youtube.com/watch?v=GsXEqfDL40k",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "metroid": {
+    "juego": "Metroid",
+    "año": 1987,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=M-U3sVX2G3w",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "super-mario-bros-3": {
+    "juego": "Super Mario Bros. 3",
+    "año": 1988,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=Q_saM7I20pY",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "disneys-ducktales--2": {
+    "juego": "Disney's DuckTales",
+    "año": 1989,
+    "tema": "Duck Tales Theme (Title Screen)",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=uJSV_wo9CY0",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mega-man-2": {
+    "juego": "Mega Man 2",
+    "año": 1989,
+    "tema": "Title Screen",
+    "compositor": "Takashi Tateishi",
+    "url": "https://www.youtube.com/watch?v=ZT9DST_M_g8",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "tetris": {
+    "juego": "Tetris",
+    "año": 1989,
+    "tema": "Type A (Korobeiniki)",
+    "compositor": "Tradicional rusa; arreglo de Hirokazu Tanaka",
+    "url": "https://www.youtube.com/watch?v=NmCCQxVBfyM",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "f-zero": {
+    "juego": "F-Zero",
+    "año": 1990,
+    "tema": "Title Screen",
+    "compositor": "Yumiko Kanki, Naoto Ishida",
+    "url": "https://www.youtube.com/watch?v=Ego3I9I5dpI",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mega-man-3": {
+    "juego": "Mega Man 3",
+    "año": 1990,
+    "tema": "Title Screen",
+    "compositor": "Yasuaki Fujita",
+    "url": "https://www.youtube.com/watch?v=2GPIijXue1k",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-mario-world": {
+    "juego": "Super Mario World",
+    "año": 1990,
+    "tema": "Title Theme",
+    "compositor": "Koji Kondo",
+    "url": "https://www.youtube.com/watch?v=PXYIReEQ24g",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-secret-of-monkey-island": {
+    "juego": "The Secret of Monkey Island",
+    "año": 1990,
+    "tema": "Opening Themes & Introduction",
+    "compositor": "Michael Land",
+    "url": "https://www.youtube.com/watch?v=Onie4N5FTlE",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-iv--1": {
+    "juego": "Final Fantasy IV",
+    "año": 1991,
+    "tema": "Main Theme of FINAL FANTASY IV",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=lLWCyvqgZIs",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "monkey-island-2-lechuck-s-revenge": {
+    "juego": "Monkey Island 2: LeChuck's Revenge",
+    "año": 1991,
+    "tema": "Opening Themes & Introduction",
+    "compositor": "Michael Land, Peter McConnell, Clint Bajakian",
+    "url": "https://www.youtube.com/watch?v=TrJw26Ld57s",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "sonic-the-hedgehog": {
+    "juego": "Sonic the Hedgehog",
+    "año": 1991,
+    "tema": "Title Theme",
+    "compositor": "Masato Nakamura",
+    "url": "https://www.youtube.com/watch?v=Oj1qi9C9TpQ",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "street-fighter-ii": {
+    "juego": "Street Fighter II",
+    "año": 1991,
+    "tema": "Guile Theme",
+    "compositor": "Yoko Shimomura",
+    "url": "https://www.youtube.com/watch?v=xOinHbF8l8Y",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-castlevania-iv": {
+    "juego": "Super Castlevania IV",
+    "año": 1991,
+    "tema": "Theme of Simon Belmont",
+    "compositor": "Masahiko Adachi, Taro Kudo",
+    "url": "https://www.youtube.com/watch?v=iWMN91gMD_4",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-a-link-to-the-past": {
+    "juego": "The Legend of Zelda: A Link to the Past",
+    "año": 1991,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=ukfppyAQ2uA",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "sonic-the-hedgehog-2": {
+    "juego": "Sonic the Hedgehog 2",
+    "año": 1992,
+    "tema": "Title Theme",
+    "compositor": "Masato Nakamura",
+    "url": "https://www.youtube.com/watch?v=kP5xK95Q0ng",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "streets-of-rage-2": {
+    "juego": "Streets of Rage 2",
+    "año": 1992,
+    "tema": "Go Straight",
+    "compositor": "Yuzo Koshiro",
+    "url": "https://www.youtube.com/watch?v=H_8rqx7KWeo",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-mario-kart": {
+    "juego": "Super Mario Kart",
+    "año": 1992,
+    "tema": "Title Screen",
+    "compositor": "Soyo Oka",
+    "url": "https://www.youtube.com/watch?v=eyGQCjPF1-c",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "doom": {
+    "juego": "Doom",
+    "año": 1993,
+    "tema": "At Doom's Gate",
+    "compositor": "Robert Prince",
+    "url": "https://www.youtube.com/watch?v=BSsfjHCFosw",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "kirby-s-adventure": {
+    "juego": "Kirby's Adventure",
+    "año": 1993,
+    "tema": "Title Screen ~ Demo",
+    "compositor": "Hirokazu Ando",
+    "url": "https://www.youtube.com/watch?v=kRdfXZESwvs",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mega-man-x": {
+    "juego": "Mega Man X",
+    "año": 1993,
+    "tema": "Opening Stage (Highway Stage)",
+    "compositor": "Setsuo Yamamoto",
+    "url": "https://www.youtube.com/watch?v=MkhIGJsYb4I",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "secret-of-mana": {
+    "juego": "Secret of Mana",
+    "año": 1993,
+    "tema": "Fear of the Heavens",
+    "compositor": "Hiroki Kikuta",
+    "url": "https://www.youtube.com/watch?v=xgM9f0CSFe8",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "star-fox": {
+    "juego": "Star Fox",
+    "año": 1993,
+    "tema": "Corneria",
+    "compositor": "Hajime Hirasawa",
+    "url": "https://www.youtube.com/watch?v=oBD3FO6ozXc",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-links-awakening": {
+    "juego": "The Legend of Zelda: Link's Awakening",
+    "año": 1993,
+    "tema": "Opening & Title Screen",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=zNse0FJ5cTM",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "donkey-kong-country": {
+    "juego": "Donkey Kong Country",
+    "año": 1994,
+    "tema": "Title Theme",
+    "compositor": "David Wise",
+    "url": "https://www.youtube.com/watch?v=F5NCSpb4hDM",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "earthbound": {
+    "juego": "EarthBound",
+    "año": 1994,
+    "tema": "Title Screen",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=tjjiIYOTzfs",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-iii--7": {
+    "juego": "Final Fantasy III",
+    "año": 1994,
+    "tema": "Terra's Theme",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=ObccgHQdos0",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "sonic-the-hedgehog-3": {
+    "juego": "Sonic the Hedgehog 3",
+    "año": 1994,
+    "tema": "Title Screen",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=1zGa676RrJs",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-metroid": {
+    "juego": "Super Metroid",
+    "año": 1994,
+    "tema": "Theme of Super Metroid",
+    "compositor": "Kenji Yamamoto; Minako Hamano",
+    "url": "https://www.youtube.com/watch?v=8NoEvgpvDQc",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "chrono-trigger": {
+    "juego": "Chrono Trigger",
+    "año": 1995,
+    "tema": "Chrono Trigger",
+    "compositor": "Yasunori Mitsuda",
+    "url": "https://www.youtube.com/watch?v=-1LDIPBWjtU",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "command-conquer": {
+    "juego": "Command & Conquer",
+    "año": 1995,
+    "tema": "Act on Instinct",
+    "compositor": "Frank Klepacki",
+    "url": "https://www.youtube.com/watch?v=tWwoyxHl7X8",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "donkey-kong-country-2-diddy-s-kong-quest": {
+    "juego": "Donkey Kong Country 2: Diddy's Kong Quest",
+    "año": 1995,
+    "tema": "Title Theme",
+    "compositor": "David Wise",
+    "url": "https://www.youtube.com/watch?v=Q73bkS4c5ZM",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "rayman": {
+    "juego": "Rayman",
+    "año": 1995,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=SIXqoUb4S24",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "super-mario-world-2-yoshi-s-island": {
+    "juego": "Super Mario World 2: Yoshi's Island",
+    "año": 1995,
+    "tema": "Title Screen",
+    "compositor": "Koji Kondo",
+    "url": "https://www.youtube.com/watch?v=8GcQ8da1H4k",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "warcraft-ii-tides-of-darkness": {
+    "juego": "Warcraft II: Tides of Darkness",
+    "año": 1995,
+    "tema": "Human 1",
+    "compositor": "Glenn Stafford",
+    "url": "https://www.youtube.com/watch?v=J6Za0rZs0Qk",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "worms": {
+    "juego": "Worms",
+    "año": 1995,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=0u796LRGUfY",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "command-conquer-red-alert": {
+    "juego": "Command & Conquer: Red Alert",
+    "año": 1996,
+    "tema": "Hell March",
+    "compositor": "Frank Klepacki",
+    "url": "https://www.youtube.com/watch?v=e3YzmjmAGoI",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "crash-bandicoot": {
+    "juego": "Crash Bandicoot",
+    "año": 1996,
+    "tema": "Main Menu",
+    "compositor": "Josh Mancell",
+    "url": "https://www.youtube.com/watch?v=XsVHNnITDR0",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "diablo": {
+    "juego": "Diablo",
+    "año": 1996,
+    "tema": "Tristram",
+    "compositor": "Matt Uelmen",
+    "url": "https://www.youtube.com/watch?v=18_hi9kugDs",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "duke-nukem-3d": {
+    "juego": "Duke Nukem 3D",
+    "año": 1996,
+    "tema": "Grabbag",
+    "compositor": "Lee Jackson",
+    "url": "https://www.youtube.com/watch?v=GGt5PgednCo",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mario-kart-64": {
+    "juego": "Mario Kart 64",
+    "año": 1996,
+    "tema": "Title Screen",
+    "compositor": "Kenta Nagata",
+    "url": "https://www.youtube.com/watch?v=YSzsHgqQQBU",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "metal-slug": {
+    "juego": "Metal Slug",
+    "año": 1996,
+    "tema": "Main Theme of Metal Slug (extended version)",
+    "compositor": "Takushi Hiyamuta",
+    "url": "https://www.youtube.com/watch?v=sj82vioqAi4",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "pokemon-blue-version": {
+    "juego": "Pokémon Blue Version",
+    "año": 1996,
+    "tema": "Opening Theme",
+    "compositor": "Junichi Masuda",
+    "url": "https://www.youtube.com/watch?v=NdJQopRuH1E",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "quake": {
+    "juego": "Quake",
+    "año": 1996,
+    "tema": "Quake Theme",
+    "compositor": "Trent Reznor",
+    "url": "https://www.youtube.com/watch?v=eeNrRHty-Lo",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "resident-evil": {
+    "juego": "Resident Evil",
+    "año": 1996,
+    "tema": "Still Dawn",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=wSoVC-LDI0U",
+    "oficial": false,
+    "categoria": "credits-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-mario-64": {
+    "juego": "Super Mario 64",
+    "año": 1996,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=pYAjvWCVkH0",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "super-mario-rpg-legend-of-the-seven-stars": {
+    "juego": "Super Mario RPG: Legend of the Seven Stars",
+    "año": 1996,
+    "tema": "Happy Adventure, Delightful Adventure",
+    "compositor": "Yoko Shimomura",
+    "url": "https://www.youtube.com/watch?v=tKZxHw-ESBk",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "tomb-raider": {
+    "juego": "Tomb Raider",
+    "año": 1996,
+    "tema": "Main Theme",
+    "compositor": "Nathan McCree",
+    "url": "https://www.youtube.com/watch?v=o8o_rmzGzP8",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "age-of-empires": {
+    "juego": "Age of Empires",
+    "año": 1997,
+    "tema": "Open",
+    "compositor": "Stephen Rippy",
+    "url": "https://www.youtube.com/watch?v=guz2lQkcY3M",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "castlevania-symphony-of-the-night": {
+    "juego": "Castlevania: Symphony of the Night",
+    "año": 1997,
+    "tema": "Dracula's Castle",
+    "compositor": "Michiru Yamane",
+    "url": "https://www.youtube.com/watch?v=X7faGl3O6Oc",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-tactics": {
+    "juego": "Final Fantasy Tactics",
+    "año": 1997,
+    "tema": "Bland Logo ~ Title Back",
+    "compositor": "Hitoshi Sakimoto",
+    "url": "https://www.youtube.com/watch?v=6SltI5MVfhU",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-vii": {
+    "juego": "Final Fantasy VII",
+    "año": 1997,
+    "tema": "Main Theme of Final Fantasy VII",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=ORpKwkq5z-4",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "goldeneye-007": {
+    "juego": "GoldenEye 007",
+    "año": 1997,
+    "tema": "Main Menu (remaster)",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=7NO0bsMp1uw",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "gran-turismo": {
+    "juego": "Gran Turismo",
+    "año": 1997,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=DiX1nLHM1Ts",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "grand-theft-auto": {
+    "juego": "Grand Theft Auto",
+    "año": 1997,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=D3Lvm1tv1mE",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "star-fox-64": {
+    "juego": "Star Fox 64",
+    "año": 1997,
+    "tema": "Title Theme (remaster)",
+    "compositor": "Koji Kondo",
+    "url": "https://www.youtube.com/watch?v=LR1yX35Xc5w",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "tekken-3": {
+    "juego": "Tekken 3",
+    "año": 1997,
+    "tema": "Opening Movie",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=mTcqfFzicCc",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-curse-of-monkey-island": {
+    "juego": "The Curse of Monkey Island",
+    "año": 1997,
+    "tema": "Main Theme",
+    "compositor": "Michael Land",
+    "url": "https://www.youtube.com/watch?v=vDOF31dnVyU",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "baldur-s-gate": {
+    "juego": "Baldur's Gate",
+    "año": 1998,
+    "tema": "Main Theme",
+    "compositor": "Michael Hoenig",
+    "url": "https://www.youtube.com/watch?v=3lkvGzSU-Uc",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "banjo-kazooie": {
+    "juego": "Banjo-Kazooie",
+    "año": 1998,
+    "tema": "Main Title",
+    "compositor": "Grant Kirkhope",
+    "url": "https://www.youtube.com/watch?v=pGWwe4OysKA",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "grim-fandango": {
+    "juego": "Grim Fandango",
+    "año": 1998,
+    "tema": "Casino Calavera",
+    "compositor": "Peter McConnell",
+    "url": "https://www.youtube.com/watch?v=QVggc7SUhj4",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "half-life": {
+    "juego": "Half-Life",
+    "año": 1998,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=4xzCroUOj2U",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "metal-gear-solid": {
+    "juego": "Metal Gear Solid",
+    "año": 1998,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=yd3zMu707XU",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "resident-evil-2": {
+    "juego": "Resident Evil 2",
+    "año": 1998,
+    "tema": "The Beginning of Story",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=2ZgrSzfTTRk",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "spyro-the-dragon": {
+    "juego": "Spyro the Dragon",
+    "año": 1998,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=J7uLGRume5A",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "starcraft": {
+    "juego": "StarCraft",
+    "año": 1998,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=HmGv4dhkNNY",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "suikoden-ii": {
+    "juego": "Suikoden II",
+    "año": 1998,
+    "tema": "Opening BGM",
+    "compositor": "Miki Higashino",
+    "url": "https://www.youtube.com/watch?v=8shHeS-fNNk",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-ocarina-of-time": {
+    "juego": "The Legend of Zelda: Ocarina of Time",
+    "año": 1998,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=bBvIZN05ZmY",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "age-of-empires-ii-the-age-of-kings": {
+    "juego": "Age of Empires II: The Age of Kings",
+    "año": 1999,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=Y2o8h0LUgU0",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "crash-team-racing": {
+    "juego": "Crash Team Racing",
+    "año": 1999,
+    "tema": "Title",
+    "compositor": "Josh Mancell",
+    "url": "https://www.youtube.com/watch?v=Yw7C-3LN87E",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-viii": {
+    "juego": "Final Fantasy VIII",
+    "año": 1999,
+    "tema": "Liberi Fatali",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=-5qt0NK5b9A",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "heroes-of-might-and-magic-iii-the-restoration-of-erathia": {
+    "juego": "Heroes of Might and Magic III: The Restoration of Erathia",
+    "año": 1999,
+    "tema": "Main Menu",
+    "compositor": "Paul Romero, Rob King, Steve Baca",
+    "url": "https://www.youtube.com/watch?v=kKg-dlrVH9k",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "pokemon-gold-version": {
+    "juego": "Pokémon Gold Version",
+    "año": 1999,
+    "tema": "Title Screen",
+    "compositor": "Junichi Masuda",
+    "url": "https://www.youtube.com/watch?v=3wKrnChnA2w",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "silent-hill": {
+    "juego": "Silent Hill",
+    "año": 1999,
+    "tema": "Silent Hill",
+    "compositor": "Akira Yamaoka",
+    "url": "https://www.youtube.com/watch?v=mdqNshgDwtQ",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-smash-bros": {
+    "juego": "Super Smash Bros.",
+    "año": 1999,
+    "tema": "Opening Cinematic",
+    "compositor": "Hirokazu Ando",
+    "url": "https://www.youtube.com/watch?v=Y3VAeauf4Rs",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "baldurs-gate-ii-shadows-of-amn": {
+    "juego": "Baldur's Gate II: Shadows of Amn",
+    "año": 2000,
+    "tema": "Main Theme",
+    "compositor": "Michael Hoenig",
+    "url": "https://www.youtube.com/watch?v=gCjnme1jXpM",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "command-conquer-red-alert-2": {
+    "juego": "Command & Conquer: Red Alert 2",
+    "año": 2000,
+    "tema": "Hell March 2",
+    "compositor": "Frank Klepacki",
+    "url": "https://www.youtube.com/watch?v=ENyxseq59YQ",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "deus-ex": {
+    "juego": "Deus Ex",
+    "año": 2000,
+    "tema": "Main Title",
+    "compositor": "Alexander Brandon",
+    "url": "https://www.youtube.com/watch?v=Rm9PJNF3sE0",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "diablo-ii": {
+    "juego": "Diablo II",
+    "año": 2000,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=aZR4xWxrI3g",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-ix": {
+    "juego": "Final Fantasy IX",
+    "año": 2000,
+    "tema": "Melodies of Life",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=Ye7BGnlTZmQ",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "paper-mario": {
+    "juego": "Paper Mario",
+    "año": 2000,
+    "tema": "Main Title",
+    "compositor": "Yuka Tsujiyoko",
+    "url": "https://www.youtube.com/watch?v=j4dlMRzIxQI",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-majora-s-mask": {
+    "juego": "The Legend of Zelda: Majora's Mask",
+    "año": 2000,
+    "tema": "Title Theme",
+    "compositor": "Koji Kondo",
+    "url": "https://www.youtube.com/watch?v=E-XXu8yku8g",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-sims": {
+    "juego": "The Sims",
+    "año": 2000,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=QU2rUU0z72Y",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "devil-may-cry": {
+    "juego": "Devil May Cry",
+    "año": 2001,
+    "tema": "Lock & Load (Blade Appearance ~ Regular Battle 2)",
+    "compositor": "Masami Ueda",
+    "url": "https://www.youtube.com/watch?v=5gORHW8Gf-0",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-x": {
+    "juego": "Final Fantasy X",
+    "año": 2001,
+    "tema": "To Zanarkand",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=6fp81GzKarQ",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "grand-theft-auto-iii": {
+    "juego": "Grand Theft Auto III",
+    "año": 2001,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=xzH7h465MMM",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "halo-combat-evolved": {
+    "juego": "Halo: Combat Evolved",
+    "año": 2001,
+    "tema": "Halo",
+    "compositor": "Martin O'Donnell; Michael Salvatori",
+    "url": "https://www.youtube.com/watch?v=DOZLSho2o-M",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "max-payne": {
+    "juego": "Max Payne",
+    "año": 2001,
+    "tema": "Main Theme",
+    "compositor": "Kärtsy Hatakka; Kimmo Kajasto",
+    "url": "https://www.youtube.com/watch?v=Cv0y0On8ZGQ",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "metal-gear-solid-2-sons-of-liberty": {
+    "juego": "Metal Gear Solid 2: Sons of Liberty",
+    "año": 2001,
+    "tema": "Metal Gear Solid Main Theme",
+    "compositor": "Harry Gregson-Williams; TAPPY",
+    "url": "https://www.youtube.com/watch?v=QiPon8lr48U",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "silent-hill-2": {
+    "juego": "Silent Hill 2",
+    "año": 2001,
+    "tema": "Theme of Laura",
+    "compositor": "Akira Yamaoka",
+    "url": "https://www.youtube.com/watch?v=td3P1-cfZ4E",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-smash-bros-melee": {
+    "juego": "Super Smash Bros. Melee",
+    "año": 2001,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=RXs4-M-ZiOg",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "age-of-mythology": {
+    "juego": "Age of Mythology",
+    "año": 2002,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=A17oUv0E-N4",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "grand-theft-auto-vice-city": {
+    "juego": "Grand Theft Auto: Vice City",
+    "año": 2002,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=Ag6H1e1rXJ0",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "kingdom-hearts": {
+    "juego": "Kingdom Hearts",
+    "año": 2002,
+    "tema": "Dearly Beloved",
+    "compositor": "Yoko Shimomura",
+    "url": "https://www.youtube.com/watch?v=5NS5EaYy8wI",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mafia": {
+    "juego": "Mafia",
+    "año": 2002,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=wCsrihEJlcU",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "medal-of-honor-allied-assault": {
+    "juego": "Medal of Honor: Allied Assault",
+    "año": 2002,
+    "tema": "Main Theme",
+    "compositor": "Michael Giacchino",
+    "url": "https://www.youtube.com/watch?v=TZmuX0rxxkY",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "metroid-prime": {
+    "juego": "Metroid Prime",
+    "año": 2002,
+    "tema": "Menu Select Theme",
+    "compositor": "Kenji Yamamoto, Kouichi Kyuma",
+    "url": "https://www.youtube.com/watch?v=WLLE_PvJ5mY",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "pokemon-ruby-version": {
+    "juego": "Pokémon Ruby Version",
+    "año": 2002,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=KeSO1hXpdB4",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "super-mario-sunshine": {
+    "juego": "Super Mario Sunshine",
+    "año": 2002,
+    "tema": "Title Screen",
+    "compositor": "Koji Kondo, Shinobu Tanaka",
+    "url": "https://www.youtube.com/watch?v=oRenp54LAOQ",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-elder-scrolls-iii-morrowind": {
+    "juego": "The Elder Scrolls III: Morrowind",
+    "año": 2002,
+    "tema": "Nerevar Rising",
+    "compositor": "Jeremy Soule",
+    "url": "https://www.youtube.com/watch?v=0lfCUSB4p6g",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-the-wind-waker": {
+    "juego": "The Legend of Zelda: The Wind Waker",
+    "año": 2002,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=rBvAz3890-Y",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "warcraft-iii-reign-of-chaos": {
+    "juego": "Warcraft III: Reign of Chaos",
+    "año": 2002,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=CPdlPfkLoQg",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "beyond-good-evil": {
+    "juego": "Beyond Good & Evil",
+    "año": 2003,
+    "tema": "Home Sweet Home (20th Anniversary)",
+    "compositor": "Christophe Héral",
+    "url": "https://www.youtube.com/watch?v=E8-Y6nrMEdg",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "call-of-duty": {
+    "juego": "Call of Duty",
+    "año": 2003,
+    "tema": "Main Menu Theme",
+    "compositor": "Michael Giacchino",
+    "url": "https://www.youtube.com/watch?v=zin-sKiTlyY",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "castlevania-aria-of-sorrow": {
+    "juego": "Castlevania: Aria of Sorrow",
+    "año": 2003,
+    "tema": "Title Screen + Name Entry",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=OApeZJ00EqA",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mario-kart-double-dash": {
+    "juego": "Mario Kart: Double Dash!!",
+    "año": 2003,
+    "tema": "Title Screen (restored)",
+    "compositor": "Kenta Nagata, Shinobu Tanaka",
+    "url": "https://www.youtube.com/watch?v=Zzt1xEpXenE",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "max-payne-2-the-fall-of-max-payne": {
+    "juego": "Max Payne 2: The Fall of Max Payne",
+    "año": 2003,
+    "tema": "Main Theme",
+    "compositor": "Kärtsy Hatakka; Kimmo Kajasto",
+    "url": "https://www.youtube.com/watch?v=u116HbMOF_Y",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "prince-of-persia-the-sands-of-time": {
+    "juego": "Prince of Persia: The Sands of Time",
+    "año": 2003,
+    "tema": "Welcome to Persia",
+    "compositor": "Stuart Chatwood",
+    "url": "https://www.youtube.com/watch?v=jYPh-T8S35g",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "silent-hill-3": {
+    "juego": "Silent Hill 3",
+    "año": 2003,
+    "tema": "You're Not Here",
+    "compositor": "Akira Yamaoka",
+    "url": "https://www.youtube.com/watch?v=UkumV_dHbkg",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "star-wars-knights-of-the-old-republic": {
+    "juego": "Star Wars: Knights of the Old Republic",
+    "año": 2003,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=FJoqspxW1wU",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "grand-theft-auto-san-andreas": {
+    "juego": "Grand Theft Auto: San Andreas",
+    "año": 2004,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=7qfbi3HACV8",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "half-life-2": {
+    "juego": "Half-Life 2",
+    "año": 2004,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=_ZaeKhITDWw",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "halo-2": {
+    "juego": "Halo 2",
+    "año": 2004,
+    "tema": "Halo Theme Mjolnir Mix",
+    "compositor": "Martin O'Donnell, Michael Salvatori",
+    "url": "https://www.youtube.com/watch?v=bwikj_lQLT0",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "metal-gear-solid-3-snake-eater": {
+    "juego": "Metal Gear Solid 3: Snake Eater",
+    "año": 2004,
+    "tema": "Snake Eater",
+    "compositor": "Norihiko Hibino",
+    "url": "https://www.youtube.com/watch?v=m2OR_JaXDaM",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "need-for-speed-underground-2": {
+    "juego": "Need for Speed: Underground 2",
+    "año": 2004,
+    "tema": "Riders on the Storm (Fredwreck Remix)",
+    "compositor": "Snoop Dogg; The Doors",
+    "url": "https://www.youtube.com/watch?v=koGT_QaCgcU",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "paper-mario-the-thousand-year-door": {
+    "juego": "Paper Mario: The Thousand-Year Door",
+    "año": 2004,
+    "tema": "Title Screen",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=WO2vCLa-Sv8",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-the-minish-cap": {
+    "juego": "The Legend of Zelda: The Minish Cap",
+    "año": 2004,
+    "tema": "Title Screen",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=JywHXhnjur8",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft": {
+    "juego": "World of Warcraft",
+    "año": 2004,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=7duPLBnaeGk",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "call-of-duty-2": {
+    "juego": "Call of Duty 2",
+    "año": 2005,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=yrmAuYSEKlg",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "devil-may-cry-3-dante-s-awakening": {
+    "juego": "Devil May Cry 3: Dante's Awakening",
+    "año": 2005,
+    "tema": "Devils Never Cry",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=xti_6Bzpa8A",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "god-of-war": {
+    "juego": "God of War",
+    "año": 2005,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=2pdRUtncwrc",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "kingdom-hearts-ii": {
+    "juego": "Kingdom Hearts II",
+    "año": 2005,
+    "tema": "Dearly Beloved",
+    "compositor": "Yoko Shimomura",
+    "url": "https://www.youtube.com/watch?v=sihC5l_gIak",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "resident-evil-4": {
+    "juego": "Resident Evil 4",
+    "año": 2005,
+    "tema": "Serenity",
+    "compositor": "Misao Senbongi; Shusaku Uchiyama",
+    "url": "https://www.youtube.com/watch?v=qBfsAUFifOo",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "shadow-of-the-colossus": {
+    "juego": "Shadow of the Colossus",
+    "año": 2005,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=Pdi1DSqBZ6Q",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "sid-meier-s-civilization-iv": {
+    "juego": "Sid Meier's Civilization IV",
+    "año": 2005,
+    "tema": "Baba Yetu",
+    "compositor": "Christopher Tin",
+    "url": "https://www.youtube.com/watch?v=IJiHDmyhE1A",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "bully": {
+    "juego": "Bully",
+    "año": 2006,
+    "tema": "Bully Main Theme",
+    "compositor": "Shawn Lee",
+    "url": "https://www.youtube.com/watch?v=l_l-e0lzJQw",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-xii": {
+    "juego": "Final Fantasy XII",
+    "año": 2006,
+    "tema": "Opening Movie (Zodiac Age Version)",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=w-bpvscX_JA",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "gears-of-war": {
+    "juego": "Gears of War",
+    "año": 2006,
+    "tema": "Gears of War",
+    "compositor": "Kevin Riepl",
+    "url": "https://www.youtube.com/watch?v=j_Pouu3EjMs",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mother-3": {
+    "juego": "Mother 3",
+    "año": 2006,
+    "tema": "We Miss You ~ Love Theme ~",
+    "compositor": "Shogo Sakai",
+    "url": "https://www.youtube.com/watch?v=fuK0R8xVi5o",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "okami": {
+    "juego": "Ōkami",
+    "año": 2006,
+    "tema": "The Sun Rises",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=ya3yxTbkh5s",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-elder-scrolls-iv-oblivion": {
+    "juego": "The Elder Scrolls IV: Oblivion",
+    "año": 2006,
+    "tema": "Reign of the Septims",
+    "compositor": "Jeremy Soule",
+    "url": "https://www.youtube.com/watch?v=y-jNCOn4-SA",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-twilight-princess": {
+    "juego": "The Legend of Zelda: Twilight Princess",
+    "año": 2006,
+    "tema": "Title Theme",
+    "compositor": "Toru Minegishi",
+    "url": "https://www.youtube.com/watch?v=9KlUihc8vls",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "wii-sports": {
+    "juego": "Wii Sports",
+    "año": 2006,
+    "tema": "Title Theme",
+    "compositor": "Kazumi Totaka",
+    "url": "https://www.youtube.com/watch?v=2qvAxPqy2wA",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "assassin-s-creed": {
+    "juego": "Assassin's Creed",
+    "año": 2007,
+    "tema": "Access the Animus",
+    "compositor": "Jesper Kyd",
+    "url": "https://www.youtube.com/watch?v=FbiTgco_Gec",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "bioshock": {
+    "juego": "BioShock",
+    "año": 2007,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=wp6QpMWaKpE",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "call-of-duty-4-modern-warfare": {
+    "juego": "Call of Duty 4: Modern Warfare",
+    "año": 2007,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=uamh1l_tmeI",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "god-of-war-ii": {
+    "juego": "God of War II",
+    "año": 2007,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=PN8nIXDUwLc",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "halo-3": {
+    "juego": "Halo 3",
+    "año": 2007,
+    "tema": "Finish the Fight",
+    "compositor": "Martin O'Donnell, Michael Salvatori",
+    "url": "https://www.youtube.com/watch?v=qJq-F51QblI",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mass-effect": {
+    "juego": "Mass Effect",
+    "año": 2007,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=TGReRiUSJ4Q",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "portal": {
+    "juego": "Portal",
+    "año": 2007,
+    "tema": "Still Alive",
+    "compositor": "Jonathan Coulton",
+    "url": "https://www.youtube.com/watch?v=dk8-IAkGuzo",
+    "oficial": false,
+    "categoria": "credits-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-mario-galaxy": {
+    "juego": "Super Mario Galaxy",
+    "año": 2007,
+    "tema": "Overture",
+    "compositor": "Mahito Yokota",
+    "url": "https://www.youtube.com/watch?v=49pOiyZYWBQ",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "team-fortress-2": {
+    "juego": "Team Fortress 2",
+    "año": 2007,
+    "tema": "Team Fortress 2",
+    "compositor": "Mike Morasky",
+    "url": "https://www.youtube.com/watch?v=le2VALy6aZQ",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-witcher": {
+    "juego": "The Witcher",
+    "año": 2007,
+    "tema": "Dusk of a Northern Kingdom",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=m0Hykg4vxdk",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "uncharted-drake-s-fortune": {
+    "juego": "Uncharted: Drake's Fortune",
+    "año": 2007,
+    "tema": "Nate's Theme",
+    "compositor": "Greg Edmonson",
+    "url": "https://www.youtube.com/watch?v=UZbF6D1yakQ",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-the-burning-crusade": {
+    "juego": "World of Warcraft: The Burning Crusade",
+    "año": 2007,
+    "tema": "The Burning Legion",
+    "compositor": "Russell Brower; Jason Hayes",
+    "url": "https://www.youtube.com/watch?v=l90oRyjvOwI",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "dead-space": {
+    "juego": "Dead Space",
+    "año": 2008,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=ILTs9lYxxHg",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "fallout-3": {
+    "juego": "Fallout 3",
+    "año": 2008,
+    "tema": "Main Title",
+    "compositor": "Inon Zur",
+    "url": "https://www.youtube.com/watch?v=zaCdY1mfctw",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "grand-theft-auto-iv": {
+    "juego": "Grand Theft Auto IV",
+    "año": 2008,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=93TW692tQb8",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "mario-kart-wii": {
+    "juego": "Mario Kart Wii",
+    "año": 2008,
+    "tema": "Main Menu",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=DwrWBtGKyQs",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "metal-gear-solid-4-guns-of-the-patriots": {
+    "juego": "Metal Gear Solid 4: Guns of the Patriots",
+    "año": 2008,
+    "tema": "Old Snake",
+    "compositor": "Harry Gregson-Williams",
+    "url": "https://www.youtube.com/watch?v=V_w8fhtkTBY",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mirror-s-edge": {
+    "juego": "Mirror's Edge",
+    "año": 2008,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=SzmUde_EK5Y",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "persona-4": {
+    "juego": "Persona 4",
+    "año": 2008,
+    "tema": "Pursuing My True Self",
+    "compositor": "Shoji Meguro",
+    "url": "https://www.youtube.com/watch?v=tiNAuVhBGd0",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-smash-bros-brawl": {
+    "juego": "Super Smash Bros. Brawl",
+    "año": 2008,
+    "tema": "Main Theme",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=zeKE0NHUtUw",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-wrath-of-the-lich-king": {
+    "juego": "World of Warcraft: Wrath of the Lich King",
+    "año": 2008,
+    "tema": "Wrath of the Lich King (Main Title)",
+    "compositor": "Russell Brower; Jason Hayes",
+    "url": "https://www.youtube.com/watch?v=z77jWTeIcnk",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "assassin-s-creed-ii": {
+    "juego": "Assassin's Creed II",
+    "año": 2009,
+    "tema": "Ezio's Family",
+    "compositor": "Jesper Kyd",
+    "url": "https://www.youtube.com/watch?v=FSVHx23ByhM",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "batman-arkham-asylum": {
+    "juego": "Batman: Arkham Asylum",
+    "año": 2009,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=eh39ZJvumV0",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "bayonetta": {
+    "juego": "Bayonetta",
+    "año": 2009,
+    "tema": "Theme of Bayonetta - Mysterious Destiny",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=jBZNe8k6oaw",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "call-of-duty-modern-warfare-2": {
+    "juego": "Call of Duty: Modern Warfare 2",
+    "año": 2009,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=elZukfP_R8w",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "demon-s-souls": {
+    "juego": "Demon's Souls",
+    "año": 2009,
+    "tema": "Main Theme",
+    "compositor": "Shunsuke Kida",
+    "url": "https://www.youtube.com/watch?v=BnZc5FAojRs",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "dragon-age-origins": {
+    "juego": "Dragon Age: Origins",
+    "año": 2009,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=3aUH08obnTk",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "left-4-dead-2": {
+    "juego": "Left 4 Dead 2",
+    "año": 2009,
+    "tema": "Intro (O Sweet Death / Chocolate Helicopter)",
+    "compositor": "Mike Morasky",
+    "url": "https://www.youtube.com/watch?v=3M3uarvzsOs",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "plants-vs-zombies": {
+    "juego": "Plants vs. Zombies",
+    "año": 2009,
+    "tema": "Crazy Dave",
+    "compositor": "Laura Shigihara",
+    "url": "https://www.youtube.com/watch?v=4LwsbE3tZlI",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "uncharted-2-among-thieves": {
+    "juego": "Uncharted 2: Among Thieves",
+    "año": 2009,
+    "tema": "Nate's Theme 2.0",
+    "compositor": "Greg Edmonson",
+    "url": "https://www.youtube.com/watch?v=To2nyZRpZ38",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "alan-wake": {
+    "juego": "Alan Wake",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=IFOtsirho84",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "assassins-creed-brotherhood": {
+    "juego": "Assassin's Creed Brotherhood",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=QkUfTArwlS4",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "bioshock-2": {
+    "juego": "BioShock 2",
+    "año": 2010,
+    "tema": "Pairbond",
+    "compositor": "Garry Schyman",
+    "url": "https://www.youtube.com/watch?v=DV9kg-M1RJw",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "call-of-duty-black-ops": {
+    "juego": "Call of Duty: Black Ops",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=OhSdSVGbPf4",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "fallout-new-vegas": {
+    "juego": "Fallout: New Vegas",
+    "año": 2010,
+    "tema": "Main Title",
+    "compositor": "Inon Zur",
+    "url": "https://www.youtube.com/watch?v=QTw6EONlwZU",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "god-of-war-iii": {
+    "juego": "God of War III",
+    "año": 2010,
+    "tema": "God of War III Overture",
+    "compositor": "Gerard Marino",
+    "url": "https://www.youtube.com/watch?v=1vmjzPSLbCg",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "halo-reach": {
+    "juego": "Halo: Reach",
+    "año": 2010,
+    "tema": "Overture",
+    "compositor": "Martin O'Donnell, Michael Salvatori",
+    "url": "https://www.youtube.com/watch?v=kjmu5bj5yBA",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "limbo": {
+    "juego": "Limbo",
+    "año": 2010,
+    "tema": "Menu",
+    "compositor": "Martin Stig Andersen",
+    "url": "https://www.youtube.com/watch?v=dnVzUbYDcqM",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mafia-ii": {
+    "juego": "Mafia II",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=K8W-bSOGEX0",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "mass-effect-2": {
+    "juego": "Mass Effect 2",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=VTsD2FjmLsw",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "metro-2033": {
+    "juego": "Metro 2033",
+    "año": 2010,
+    "tema": "Main Theme",
+    "compositor": "Alexey Omelchuk",
+    "url": "https://www.youtube.com/watch?v=an0rZ-knfpI",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "red-dead-redemption": {
+    "juego": "Red Dead Redemption",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=NDXwjddvw4o",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "sid-meier-s-civilization-v": {
+    "juego": "Sid Meier's Civilization V",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=F6Ni5twkPbY",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "starcraft-ii-wings-of-liberty": {
+    "juego": "StarCraft II: Wings of Liberty",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=FTrIeJjz0YE",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "super-mario-galaxy-2": {
+    "juego": "Super Mario Galaxy 2",
+    "año": 2010,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=fObqGnM9z7w",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-cataclysm": {
+    "juego": "World of Warcraft: Cataclysm",
+    "año": 2010,
+    "tema": "The Shattering",
+    "compositor": "Russell Brower; Derek Duke; Glenn Stafford; Neal Acree; David Arkenstone",
+    "url": "https://www.youtube.com/watch?v=N-bVd9t2XA0",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "assassins-creed-revelations": {
+    "juego": "Assassin's Creed Revelations",
+    "año": 2011,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=2KndDDQZveQ",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "bastion": {
+    "juego": "Bastion",
+    "año": 2011,
+    "tema": "Get Used to It",
+    "compositor": "Darren Korb",
+    "url": "https://www.youtube.com/watch?v=2mdQBvMBnKk",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "batman-arkham-city": {
+    "juego": "Batman: Arkham City",
+    "año": 2011,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=TKroT98Ep0Y",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "battlefield-3": {
+    "juego": "Battlefield 3",
+    "año": 2011,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=KtC6XmH_19o",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "dark-souls": {
+    "juego": "Dark Souls",
+    "año": 2011,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=iZ0Yp79Odl8",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "deus-ex-human-revolution": {
+    "juego": "Deus Ex: Human Revolution",
+    "año": 2011,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=FUy87tpfNe4",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "minecraft-java-edition": {
+    "juego": "Minecraft: Java Edition",
+    "año": 2011,
+    "tema": "Minecraft",
+    "compositor": "C418",
+    "url": "https://www.youtube.com/watch?v=2S54N2mFV_A",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "portal-2": {
+    "juego": "Portal 2",
+    "año": 2011,
+    "tema": "Want You Gone",
+    "compositor": "Jonathan Coulton",
+    "url": "https://www.youtube.com/watch?v=3fVUU7Drv2I",
+    "oficial": false,
+    "categoria": "credits-theme",
+    "prioridad": "imprescindible"
+  },
+  "terraria": {
+    "juego": "Terraria",
+    "año": 2011,
+    "tema": "Title Screen",
+    "compositor": "Scott Lloyd Shelly",
+    "url": "https://www.youtube.com/watch?v=LFmnZ6VMd_4",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-elder-scrolls-v-skyrim": {
+    "juego": "The Elder Scrolls V: Skyrim",
+    "año": 2011,
+    "tema": "Dragonborn",
+    "compositor": "Jeremy Soule",
+    "url": "https://www.youtube.com/watch?v=813-3iL5OsE",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-witcher-2-assassins-of-kings": {
+    "juego": "The Witcher 2: Assassins of Kings",
+    "año": 2011,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=gmN0aX1ZMRI",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "uncharted-3-drake-s-deception": {
+    "juego": "Uncharted 3: Drake's Deception",
+    "año": 2011,
+    "tema": "Nate's Theme 3.0",
+    "compositor": "Greg Edmonson",
+    "url": "https://www.youtube.com/watch?v=LFhMEb_vb7o",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "assassin-s-creed-iii": {
+    "juego": "Assassin's Creed III",
+    "año": 2012,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=n5q1ObIH5pk",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "borderlands-2": {
+    "juego": "Borderlands 2",
+    "año": 2012,
+    "tema": "Short Change Hero",
+    "compositor": "The Heavy",
+    "url": "https://www.youtube.com/watch?v=nUVKEfKTWIE",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "call-of-duty-black-ops-ii": {
+    "juego": "Call of Duty: Black Ops II",
+    "año": 2012,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=M7GC_TaJxMI",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "diablo-iii": {
+    "juego": "Diablo III",
+    "año": 2012,
+    "tema": "Main Theme",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=VfGeeZwv4Os",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "dishonored": {
+    "juego": "Dishonored",
+    "año": 2012,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=A6dMHmewxLc",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "far-cry-3": {
+    "juego": "Far Cry 3",
+    "año": 2012,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=OQzb1KGfCPs",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "hotline-miami": {
+    "juego": "Hotline Miami",
+    "año": 2012,
+    "tema": "Hydrogen",
+    "compositor": "M.O.O.N.",
+    "url": "https://www.youtube.com/watch?v=SNE2oCZH_4k",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "journey": {
+    "juego": "Journey",
+    "año": 2012,
+    "tema": "Nascence",
+    "compositor": "Austin Wintory",
+    "url": "https://www.youtube.com/watch?v=1fd5P98Apzg",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mass-effect-3": {
+    "juego": "Mass Effect 3",
+    "año": 2012,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=KdJaaQTij28",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-mists-of-pandaria": {
+    "juego": "World of Warcraft: Mists of Pandaria",
+    "año": 2012,
+    "tema": "Heart of Pandaria",
+    "compositor": "Russell Brower; Neal Acree; Jeremy Soule",
+    "url": "https://www.youtube.com/watch?v=MsDRarTOtas",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "xcom-enemy-unknown": {
+    "juego": "XCOM: Enemy Unknown",
+    "año": 2012,
+    "tema": "Main Menu Theme",
+    "compositor": "Michael McCann",
+    "url": "https://www.youtube.com/watch?v=f-cdXsAAme0",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "assassins-creed-iv-black-flag": {
+    "juego": "Assassin's Creed IV Black Flag",
+    "año": 2013,
+    "tema": "Assassin's Creed IV Black Flag Main Theme",
+    "compositor": "Brian Tyler",
+    "url": "https://www.youtube.com/watch?v=UNREuwdJCw0",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "bioshock-infinite": {
+    "juego": "BioShock Infinite",
+    "año": 2013,
+    "tema": "Elizabeth's Theme",
+    "compositor": "Garry Schyman",
+    "url": "https://www.youtube.com/watch?v=9JO8MqT4cCE",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "grand-theft-auto-v": {
+    "juego": "Grand Theft Auto V",
+    "año": 2013,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=KzKvPrIPVbE",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "metro-last-light": {
+    "juego": "Metro: Last Light",
+    "año": 2013,
+    "tema": "Main Theme",
+    "compositor": "Alexey Omelchuk",
+    "url": "https://www.youtube.com/watch?v=-7H0QfU5J04",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "papers-please": {
+    "juego": "Papers, Please",
+    "año": 2013,
+    "tema": "Main Theme",
+    "compositor": "Lucas Pope",
+    "url": "https://www.youtube.com/watch?v=OBQE_TNI7zw",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-mario-3d-world": {
+    "juego": "Super Mario 3D World",
+    "año": 2013,
+    "tema": "Main Theme",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=B0M_zZRn-yo",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-last-of-us": {
+    "juego": "The Last of Us",
+    "año": 2013,
+    "tema": "The Last of Us",
+    "compositor": "Gustavo Santaolalla",
+    "url": "https://www.youtube.com/watch?v=Pt1pOY3_W64",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-a-link-between-worlds": {
+    "juego": "The Legend of Zelda: A Link Between Worlds",
+    "año": 2013,
+    "tema": "Title Theme",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=dvGoqMZ2Ko0",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "tomb-raider--2": {
+    "juego": "Tomb Raider",
+    "año": 2013,
+    "tema": "A Survivor Is Born",
+    "compositor": "Jason Graves",
+    "url": "https://www.youtube.com/watch?v=EZelAOAPaBs",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "assassins-creed-unity": {
+    "juego": "Assassin's Creed Unity",
+    "año": 2014,
+    "tema": "Unity",
+    "compositor": "Chris Tilton",
+    "url": "https://www.youtube.com/watch?v=K_qyHBfNoGY",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "dark-souls-ii": {
+    "juego": "Dark Souls II",
+    "año": 2014,
+    "tema": "Dark Souls II",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=JRws7_OPhYM",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "dragon-age-inquisition": {
+    "juego": "Dragon Age: Inquisition",
+    "año": 2014,
+    "tema": "Dragon Age Inquisition Theme",
+    "compositor": "Trevor Morris",
+    "url": "https://www.youtube.com/watch?v=DFX7v83OTbc",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "mario-kart-8": {
+    "juego": "Mario Kart 8",
+    "año": 2014,
+    "tema": "Title Screen",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=UJVdnt9sdWo",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "shovel-knight": {
+    "juego": "Shovel Knight",
+    "año": 2014,
+    "tema": "Main Theme",
+    "compositor": "Jake Kaufman",
+    "url": "https://www.youtube.com/watch?v=jHIpLwq-phU",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "transistor": {
+    "juego": "Transistor",
+    "año": 2014,
+    "tema": "Old Friends",
+    "compositor": "Darren Korb",
+    "url": "https://www.youtube.com/watch?v=ql8K3KJyWgY",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-warlords-of-draenor": {
+    "juego": "World of Warcraft: Warlords of Draenor",
+    "año": 2014,
+    "tema": "A Siege of Worlds",
+    "compositor": "Russell Brower; Neal Acree; Eimear Noone; Edo Guidotti; Sam Cardon; Jason Hayes; Clint Bajakian; Craig Stuart Garfinkle",
+    "url": "https://www.youtube.com/watch?v=1Ab4B0_xw4o",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "batman-arkham-knight": {
+    "juego": "Batman: Arkham Knight",
+    "año": 2015,
+    "tema": "Arkham Knight (Main Theme)",
+    "compositor": "Nick Arundel; David Buckley",
+    "url": "https://www.youtube.com/watch?v=IiR7QQqZoXQ",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "bloodborne": {
+    "juego": "Bloodborne",
+    "año": 2015,
+    "tema": "Omen",
+    "compositor": "Ryan Amon",
+    "url": "https://www.youtube.com/watch?v=jM5RC5KBW4w",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "fallout-4": {
+    "juego": "Fallout 4",
+    "año": 2015,
+    "tema": "Main Theme",
+    "compositor": "Inon Zur",
+    "url": "https://www.youtube.com/watch?v=xn8fQMRsaqU",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "life-is-strange": {
+    "juego": "Life Is Strange",
+    "año": 2015,
+    "tema": "To All of You",
+    "compositor": "Syd Matters",
+    "url": "https://www.youtube.com/watch?v=LnG6icGIm0o",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "metal-gear-solid-v-the-phantom-pain": {
+    "juego": "Metal Gear Solid V: The Phantom Pain",
+    "año": 2015,
+    "tema": "Sins of the Father",
+    "compositor": "Akihiro Honda",
+    "url": "https://www.youtube.com/watch?v=y8VfziFZMGY",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "ori-and-the-blind-forest": {
+    "juego": "Ori and the Blind Forest",
+    "año": 2015,
+    "tema": "Ori, Lost in the Storm",
+    "compositor": "Gareth Coker",
+    "url": "https://www.youtube.com/watch?v=U-tWqEod9Ig",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-witcher-3-wild-hunt": {
+    "juego": "The Witcher 3: Wild Hunt",
+    "año": 2015,
+    "tema": "The Trail",
+    "compositor": "Marcin Przybyłowicz",
+    "url": "https://www.youtube.com/watch?v=i1qjKo6Ts60",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "undertale": {
+    "juego": "Undertale",
+    "año": 2015,
+    "tema": "Once Upon a Time",
+    "compositor": "Toby Fox",
+    "url": "https://www.youtube.com/watch?v=0AQMAth2gio",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "battlefield-1": {
+    "juego": "Battlefield 1",
+    "año": 2016,
+    "tema": "Battlefield One",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=MZzJOncLnnU",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "dark-souls-iii": {
+    "juego": "Dark Souls III",
+    "año": 2016,
+    "tema": "Main Theme",
+    "compositor": "Yuka Kitamura",
+    "url": "https://www.youtube.com/watch?v=eXLRwFoB6tU",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "doom--2": {
+    "juego": "Doom",
+    "año": 2016,
+    "tema": "Rip & Tear",
+    "compositor": "Mick Gordon",
+    "url": "https://www.youtube.com/watch?v=2qY8h2ScKJQ",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "inside": {
+    "juego": "Inside",
+    "año": 2016,
+    "tema": "Shockwave",
+    "compositor": "Martin Stig Andersen; SØS Gunver Ryberg",
+    "url": "https://www.youtube.com/watch?v=Go3H55b2l-M",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "persona-5": {
+    "juego": "Persona 5",
+    "año": 2016,
+    "tema": "Wake Up, Get Up, Get Out There",
+    "compositor": "Shoji Meguro",
+    "url": "https://www.youtube.com/watch?v=azNG-AU0eGg",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "stardew-valley": {
+    "juego": "Stardew Valley",
+    "año": 2016,
+    "tema": "Stardew Valley Overture",
+    "compositor": "ConcernedApe",
+    "url": "https://www.youtube.com/watch?v=1I7vAflFKS4",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "uncharted-4-a-thief-s-end": {
+    "juego": "Uncharted 4: A Thief's End",
+    "año": 2016,
+    "tema": "A Thief's End",
+    "compositor": "Henry Jackman",
+    "url": "https://www.youtube.com/watch?v=hyVfs0CnfPo",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-legion": {
+    "juego": "World of Warcraft: Legion",
+    "año": 2016,
+    "tema": "Kingdoms Will Burn",
+    "compositor": "Russell Brower; Neal Acree; Sam Cardon; Edo Guidotti; Glenn Stafford",
+    "url": "https://www.youtube.com/watch?v=5GO3CBeuLO0",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "assassins-creed-origins": {
+    "juego": "Assassin's Creed Origins",
+    "año": 2017,
+    "tema": "Assassin's Creed Origins Main Theme",
+    "compositor": "Sarah Schachner",
+    "url": "https://www.youtube.com/watch?v=h4fOIVlEOIY",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "cuphead": {
+    "juego": "Cuphead",
+    "año": 2017,
+    "tema": "Don't Deal with the Devil",
+    "compositor": "Kris Maddigan",
+    "url": "https://www.youtube.com/watch?v=D4Hr0L9PrAg",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "divinity-original-sin-ii": {
+    "juego": "Divinity: Original Sin II",
+    "año": 2017,
+    "tema": "Divinity - Original Sin 2 (Main Theme)",
+    "compositor": "Borislav Slavov",
+    "url": "https://www.youtube.com/watch?v=-UD4pBjqPlk",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "hollow-knight": {
+    "juego": "Hollow Knight",
+    "año": 2017,
+    "tema": "Hollow Knight",
+    "compositor": "Christopher Larkin",
+    "url": "https://www.youtube.com/watch?v=2c_cOxx69H0",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "horizon-zero-dawn": {
+    "juego": "Horizon Zero Dawn",
+    "año": 2017,
+    "tema": "Aloy's Theme (Part 1 - Motherland)",
+    "compositor": "Joris de Man",
+    "url": "https://www.youtube.com/watch?v=ZHfhYAijmo8",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "nier-automata": {
+    "juego": "Nier: Automata",
+    "año": 2017,
+    "tema": "Weight of the World (English Version)",
+    "compositor": "Keiichi Okabe",
+    "url": "https://www.youtube.com/watch?v=ToBQY630PZE",
+    "oficial": true,
+    "categoria": "credits-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-mario-odyssey": {
+    "juego": "Super Mario Odyssey",
+    "año": 2017,
+    "tema": "Jump Up, Super Star!",
+    "compositor": "Naoto Kubo",
+    "url": "https://www.youtube.com/watch?v=gaW-hZUyhZc",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-breath-of-the-wild": {
+    "juego": "The Legend of Zelda: Breath of the Wild",
+    "año": 2017,
+    "tema": "Main Theme",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=kg7cO50-_MY",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "assassins-creed-odyssey": {
+    "juego": "Assassin's Creed Odyssey",
+    "año": 2018,
+    "tema": "Legend of the Eagle Bearer",
+    "compositor": "The Flight",
+    "url": "https://www.youtube.com/watch?v=eA0nbtxfeq4",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "celeste": {
+    "juego": "Celeste",
+    "año": 2018,
+    "tema": "First Steps",
+    "compositor": "Lena Raine",
+    "url": "https://www.youtube.com/watch?v=N8OHSXvneOE",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "god-of-war--1": {
+    "juego": "God of War",
+    "año": 2018,
+    "tema": "God of War",
+    "compositor": "Bear McCreary",
+    "url": "https://www.youtube.com/watch?v=jpyVfd8TyoI",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "marvels-spider-man": {
+    "juego": "Marvel's Spider-Man",
+    "año": 2018,
+    "tema": "Spider-Man",
+    "compositor": "John Paesano",
+    "url": "https://www.youtube.com/watch?v=B_jPNlVeZNQ",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "monster-hunter-world": {
+    "juego": "Monster Hunter: World",
+    "año": 2018,
+    "tema": "Stars at Our Backs",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=po_t8I9FC2Y",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "red-dead-redemption-2": {
+    "juego": "Red Dead Redemption 2",
+    "año": 2018,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=5iGoLmFK8jw",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "super-smash-bros-ultimate": {
+    "juego": "Super Smash Bros. Ultimate",
+    "año": 2018,
+    "tema": "Lifelight",
+    "compositor": "Hideki Sakamoto",
+    "url": "https://www.youtube.com/watch?v=EhgDibw7vB4",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-battle-for-azeroth": {
+    "juego": "World of Warcraft: Battle for Azeroth",
+    "año": 2018,
+    "tema": "Before the Storm",
+    "compositor": "Glenn Stafford",
+    "url": "https://www.youtube.com/watch?v=4j5tO5MDSdM",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "a-plague-tale-innocence": {
+    "juego": "A Plague Tale: Innocence",
+    "año": 2019,
+    "tema": "A Plague Tale",
+    "compositor": "Olivier Deriviere",
+    "url": "https://www.youtube.com/watch?v=1rLzHnrWmQg",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "death-stranding": {
+    "juego": "Death Stranding",
+    "año": 2019,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=uoeYdshP8AQ",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "disco-elysium": {
+    "juego": "Disco Elysium",
+    "año": 2019,
+    "tema": "Instrument of Surrender",
+    "compositor": "British Sea Power",
+    "url": "https://www.youtube.com/watch?v=qMUoWTEIGx4",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "fire-emblem-three-houses": {
+    "juego": "Fire Emblem: Three Houses",
+    "año": 2019,
+    "tema": "The Edge of Dawn (Seasons of Warfare)",
+    "compositor": "Takeru Kanazaki",
+    "url": "https://www.youtube.com/watch?v=FSXuM2v0YLY",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "metro-exodus": {
+    "juego": "Metro Exodus",
+    "año": 2019,
+    "tema": "Premonition",
+    "compositor": "Alexey Omelchuk",
+    "url": "https://www.youtube.com/watch?v=sbDMFB5E4qk",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "outer-wilds": {
+    "juego": "Outer Wilds",
+    "año": 2019,
+    "tema": "Main Title",
+    "compositor": "Andrew Prahlow",
+    "url": "https://www.youtube.com/watch?v=vfCxLVQaSis",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "sekiro-shadows-die-twice": {
+    "juego": "Sekiro: Shadows Die Twice",
+    "año": 2019,
+    "tema": "Sekiro (The One-Armed Wolf)",
+    "compositor": "Yuka Kitamura",
+    "url": "https://www.youtube.com/watch?v=geZ9-h4UiKw",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "star-wars-jedi-fallen-order": {
+    "juego": "Star Wars Jedi: Fallen Order",
+    "año": 2019,
+    "tema": "Main Menu Theme",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=kwJBxSdoHtk",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "animal-crossing-new-horizons": {
+    "juego": "Animal Crossing: New Horizons",
+    "año": 2020,
+    "tema": "Main Theme",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=k2SRq5cVSYw",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "cyberpunk-2077": {
+    "juego": "Cyberpunk 2077",
+    "año": 2020,
+    "tema": "V",
+    "compositor": "Marcin Przybyłowicz",
+    "url": "https://www.youtube.com/watch?v=JYC8aINHFxc",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "doom-eternal": {
+    "juego": "Doom Eternal",
+    "año": 2020,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=_WnP1wKxW4M",
+    "oficial": false,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-vii-remake": {
+    "juego": "Final Fantasy VII Remake",
+    "año": 2020,
+    "tema": "Main Theme of FFVII - Sector 7 Undercity",
+    "compositor": "Nobuo Uematsu; Shotaro Shima",
+    "url": "https://www.youtube.com/watch?v=sgM0i9I6Sd0",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "ghost-of-tsushima": {
+    "juego": "Ghost of Tsushima",
+    "año": 2020,
+    "tema": "The Way of the Ghost",
+    "compositor": "Ilan Eshkeri",
+    "url": "https://www.youtube.com/watch?v=uoqWH32i1wg",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "hades--1": {
+    "juego": "Hades",
+    "año": 2020,
+    "tema": "No Escape",
+    "compositor": "Darren Korb",
+    "url": "https://www.youtube.com/watch?v=oksESAMg7WM",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "ori-and-the-will-of-the-wisps": {
+    "juego": "Ori and the Will of the Wisps",
+    "año": 2020,
+    "tema": "Main Theme",
+    "compositor": "Gareth Coker",
+    "url": "https://www.youtube.com/watch?v=Qh3NnE7Ye2M",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-last-of-us-part-ii": {
+    "juego": "The Last of Us Part II",
+    "año": 2020,
+    "tema": "The Last of Us Part II",
+    "compositor": "Gustavo Santaolalla",
+    "url": "https://www.youtube.com/watch?v=lB_66LLKSGA",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-shadowlands": {
+    "juego": "World of Warcraft: Shadowlands",
+    "año": 2020,
+    "tema": "Through the Roof of the World",
+    "compositor": "Neal Acree; Glenn Stafford; David Arkenstone; Grant Kirkhope; Jake Lefkowitz",
+    "url": "https://www.youtube.com/watch?v=FhQZiqacsnk",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "halo-infinite": {
+    "juego": "Halo Infinite",
+    "año": 2021,
+    "tema": "Set a Fire in Your Heart",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=iQtYNjxdZRU",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "a-plague-tale-requiem": {
+    "juego": "A Plague Tale: Requiem",
+    "año": 2022,
+    "tema": "A Plague Tale Requiem",
+    "compositor": "Olivier Deriviere",
+    "url": "https://www.youtube.com/watch?v=xdFdLiTGdJs",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "elden-ring": {
+    "juego": "Elden Ring",
+    "año": 2022,
+    "tema": "Elden Ring",
+    "compositor": "Tsukasa Saitoh",
+    "url": "https://www.youtube.com/watch?v=KBP1zYwBzOE",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "god-of-war-ragnarok": {
+    "juego": "God of War Ragnarök",
+    "año": 2022,
+    "tema": "God of War Ragnarök",
+    "compositor": "Bear McCreary",
+    "url": "https://www.youtube.com/watch?v=V5Ar0dKnl6Y",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "horizon-forbidden-west": {
+    "juego": "Horizon Forbidden West",
+    "año": 2022,
+    "tema": "In the Flood",
+    "compositor": "Oleksa Lozowchuk",
+    "url": "https://www.youtube.com/watch?v=9H8zNzSC5Cg",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "tunic": {
+    "juego": "Tunic",
+    "año": 2022,
+    "tema": "Memories of Memories",
+    "compositor": "Lifeformed, Janice Kwan",
+    "url": "https://www.youtube.com/watch?v=K04WmBtVsOs",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-dragonflight": {
+    "juego": "World of Warcraft: Dragonflight",
+    "año": 2022,
+    "tema": "The Isles Awaken",
+    "compositor": "Jake Lefkowitz; Glenn Stafford; David Arkenstone",
+    "url": "https://www.youtube.com/watch?v=vdj628W5x_s",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "alan-wake-ii": {
+    "juego": "Alan Wake II",
+    "año": 2023,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=IzTrJ3RxeNQ",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "baldurs-gate-iii": {
+    "juego": "Baldur's Gate III",
+    "año": 2023,
+    "tema": "Main Theme, Pt. 1",
+    "compositor": "Borislav Slavov",
+    "url": "https://www.youtube.com/watch?v=h2dqAADHnzw",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "diablo-iv": {
+    "juego": "Diablo IV",
+    "año": 2023,
+    "tema": "Menu",
+    "compositor": "Leo Kaliski, Ted Reedy, Derek Duke",
+    "url": "https://www.youtube.com/watch?v=avwcauF7GOc",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-xvi": {
+    "juego": "Final Fantasy XVI",
+    "año": 2023,
+    "tema": "Land of Eikons",
+    "compositor": "Masayoshi Soken",
+    "url": "https://www.youtube.com/watch?v=t1m7sW6xmTI",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "hogwarts-legacy": {
+    "juego": "Hogwarts Legacy",
+    "año": 2023,
+    "tema": "Overture to the Unwritten",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=eCyMy9ZStnM",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "lies-of-p": {
+    "juego": "Lies of P",
+    "año": 2023,
+    "tema": "Feel",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=OCwb7LaEHzw",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "starfield": {
+    "juego": "Starfield",
+    "año": 2023,
+    "tema": "Into the Starfield",
+    "compositor": "Inon Zur",
+    "url": "https://www.youtube.com/watch?v=h_y3jmUfq80",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "super-mario-bros-wonder": {
+    "juego": "Super Mario Bros. Wonder",
+    "año": 2023,
+    "tema": "Overworld",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=QaXBW0irC4k",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-tears-of-the-kingdom": {
+    "juego": "The Legend of Zelda: Tears of the Kingdom",
+    "año": 2023,
+    "tema": "Main Theme",
+    "compositor": "Manaka Kataoka",
+    "url": "https://www.youtube.com/watch?v=_DTpj57vBGs",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "astro-bot": {
+    "juego": "Astro Bot",
+    "año": 2024,
+    "tema": "Astro",
+    "compositor": "Kenneth C. M. Young",
+    "url": "https://www.youtube.com/watch?v=hrrsdO959is",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "balatro": {
+    "juego": "Balatro",
+    "año": 2024,
+    "tema": "Balatro Main Theme",
+    "compositor": "LouisF",
+    "url": "https://www.youtube.com/watch?v=tRPrh5C8pdo",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "final-fantasy-vii-rebirth": {
+    "juego": "Final Fantasy VII Rebirth",
+    "año": 2024,
+    "tema": "No Promises to Keep",
+    "compositor": "Nobuo Uematsu",
+    "url": "https://www.youtube.com/watch?v=QskW_S15TfI",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "metaphor-refantazio": {
+    "juego": "Metaphor: ReFantazio",
+    "año": 2024,
+    "tema": "Melancholy Star (extended version)",
+    "compositor": "Shoji Meguro",
+    "url": "https://www.youtube.com/watch?v=mz-P2UqoME4",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "persona-3-reload": {
+    "juego": "Persona 3 Reload",
+    "año": 2024,
+    "tema": "Full Moon Full Life",
+    "compositor": "Atsushi Kitajoh",
+    "url": "https://www.youtube.com/watch?v=hWhgrA2dhrk",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "stellar-blade": {
+    "juego": "Stellar Blade",
+    "año": 2024,
+    "tema": "The Song of Destiny",
+    "compositor": "SHIFT UP; Oliver Good",
+    "url": "https://www.youtube.com/watch?v=m9l-cCTV7vc",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-the-war-within": {
+    "juego": "World of Warcraft: The War Within",
+    "año": 2024,
+    "tema": "The War Within (Main Title)",
+    "compositor": "Adam Burgess; Jason Hayes",
+    "url": "https://www.youtube.com/watch?v=cZdOEZoDBOk",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "clair-obscur-expedition-33": {
+    "juego": "Clair Obscur: Expedition 33",
+    "año": 2025,
+    "tema": "Alicia",
+    "compositor": "Lorien Testard",
+    "url": "https://www.youtube.com/watch?v=1-Fnt9UXEjA",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "death-stranding-2-on-the-beach": {
+    "juego": "Death Stranding 2: On the Beach",
+    "año": 2025,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=8Ica3K69tog",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "hades-ii": {
+    "juego": "Hades II",
+    "año": 2025,
+    "tema": "Death to Chronos",
+    "compositor": "Darren Korb",
+    "url": "https://www.youtube.com/watch?v=fNracXPHEic",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "hollow-knight-silksong": {
+    "juego": "Hollow Knight: Silksong",
+    "año": 2025,
+    "tema": "Enter Pharloom",
+    "compositor": "Christopher Larkin",
+    "url": "https://www.youtube.com/watch?v=A8DxjnNEosQ",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "kingdom-come-deliverance-ii": {
+    "juego": "Kingdom Come: Deliverance II",
+    "año": 2025,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=jD1vK93im_I",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "007-first-light": {
+    "juego": "007 First Light",
+    "año": 2026,
+    "tema": "First Light",
+    "compositor": "Lana Del Rey",
+    "url": "https://www.youtube.com/watch?v=FRwqGk6GB3I",
+    "oficial": true,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "control-resonant--1": {
+    "juego": "Control Resonant",
+    "año": 2026,
+    "tema": "The One I Once Knew",
+    "compositor": "Petri Alanko",
+    "url": "https://www.youtube.com/watch?v=XyrYNZUurxg",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "crimson-desert-enhanced--1": {
+    "juego": "Crimson Desert Enhanced",
+    "año": 2026,
+    "tema": "Main Menu Theme",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=Niwz_hrcKXI",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  },
+  "grand-theft-auto-vi": {
+    "juego": "Grand Theft Auto VI",
+    "año": 2026,
+    "tema": "Flower In A Hurricane",
+    "compositor": "Justice; Tame Impala; SZA; King Gizzard & the Lizard Wizard",
+    "url": "https://www.youtube.com/watch?v=5dPwBWvmcbQ",
+    "oficial": true,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "pragmata": {
+    "juego": "Pragmata",
+    "año": 2026,
+    "tema": "Memories Are You",
+    "compositor": "Yasumasa Kitagawa; YU-KA",
+    "url": "https://www.youtube.com/watch?v=XpOow6xKXvI",
+    "oficial": false,
+    "categoria": "representative-theme",
+    "prioridad": "imprescindible"
+  },
+  "the-legend-of-zelda-ocarina-of-time--1": {
+    "juego": "The Legend of Zelda: Ocarina of Time",
+    "año": 2026,
+    "tema": null,
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=T4Eh0M-Sh_g",
+    "oficial": true,
+    "categoria": null,
+    "prioridad": "imprescindible"
+  },
+  "world-of-warcraft-midnight": {
+    "juego": "World of Warcraft: Midnight",
+    "año": 2026,
+    "tema": "Midnight (Main Title)",
+    "compositor": null,
+    "url": "https://www.youtube.com/watch?v=CZ-hdA3WEAM",
+    "oficial": false,
+    "categoria": "main-theme",
+    "prioridad": "imprescindible"
+  }
+}
